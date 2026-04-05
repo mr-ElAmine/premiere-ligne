@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "title": "PREMIERE LIGNE - Transport & Moving",
+    "description": "Professional and personal transport, logistics and moving company. Serving France and internationally."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "moving": "Moving",
+    "transport": "Transport",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "getQuote": "Request a quote",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "title": "TRANSPORT &",
+      "titleAccent": "MOVING",
+      "subtitle": "STRESS-FREE WITH PREMIERE LIGNE",
+      "description": "PREMIERE LIGNE is a transport, logistics and moving company for professionals and individuals. We meet our clients' needs with care, safety and professionalism.",
+      "cta1": "Request a quote",
+      "cta2": "Our services"
+    },
+    "services": {
+      "tag": "Our Services",
+      "title": "WHAT WE OFFER",
+      "description": "With our expertise in transport, logistics and moving, we strive to keep our prices affordable and inflation-resistant.",
+      "items": [
+        {
+          "title": "Local Moving",
+          "description": "We support your moving project throughout France and Europe."
+        },
+        {
+          "title": "International Transport",
+          "description": "Sending parcels and goods to Africa (Cameroon, etc.) and Europe. Door-to-door service."
+        },
+        {
+          "title": "Moving Kit",
+          "description": "We offer several complete moving kits. No need to worry about the details."
+        },
+        {
+          "title": "Storage Space",
+          "description": "Need storage space? We offer custom solutions for short and long-term needs."
+        }
+      ]
+    },
+    "whyUs": {
+      "tag": "Why Premiere Ligne",
+      "title": "WHY CHOOSE US?",
+      "description": "We stand out through our unwavering commitment to customer satisfaction and our unique approach that puts your needs at the heart of our service.",
+      "features": [
+        {
+          "title": "Flexibility and adaptability",
+          "description": "We adapt to your unique needs to provide you with a hassle-free transport and moving experience."
+        },
+        {
+          "title": "Experienced team",
+          "description": "Our highly qualified team is trained to handle every step of your operations with skill."
+        }
+      ],
+      "stats": [
+        {
+          "value": "15",
+          "suffix": "+",
+          "label": "Years of experience"
+        },
+        {
+          "value": "2000",
+          "suffix": "+",
+          "label": "Satisfied clients"
+        },
+        {
+          "value": "98",
+          "suffix": "%",
+          "label": "Satisfaction rate"
+        },
+        {
+          "value": "5",
+          "suffix": "",
+          "label": "Countries served"
+        }
+      ]
+    },
+    "portfolio": {
+      "tag": "Our Work",
+      "title": "They trust us",
+      "items": [
+        {
+          "title": "Moving Toulouse - Douala"
+        },
+        {
+          "title": "Goods transport Paris - Cergy"
+        },
+        {
+          "title": "Office moving Lyon"
+        },
+        {
+          "title": "Long-term storage Eragny"
+        },
+        {
+          "title": "Parcel shipping France - Cameroon"
+        },
+        {
+          "title": "Residential moving Versailles"
+        }
+      ]
+    },
+    "testimonials": {
+      "tag": "Testimonials",
+      "title": "What our clients say",
+      "items": [
+        {
+          "quote": "We had urgent parcels to deliver to Douala, Cameroon. We were impressed by the professionalism of the Premiere Ligne team. Parcels were perfectly packed and delivered on time. Thank you PL!",
+          "name": "Roger NGWEN",
+          "role": "CEO of TARGET"
+        },
+        {
+          "quote": "Complete service, pickup in Toulouse and delivery in Douala, all operations included. Very satisfied.",
+          "name": "Paul NGUESSONGE",
+          "role": "Operations Director, AFRICMONENY"
+        },
+        {
+          "quote": "Punctual, careful and very professional team. My move went smoothly without any issues. I highly recommend them.",
+          "name": "Marie DUBOIS",
+          "role": "Individual, Cergy"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to move?",
+      "subtitle": "Contact us today for a free, personalized quote.",
+      "button": "Request a quote"
+    },
+    "faq": {
+      "tag": "FAQ",
+      "title": "Have questions?",
+      "description": "Thanks to our FAQ, you'll likely find an answer among the most frequently asked questions from our clients.",
+      "items": [
+        {
+          "question": "How can we contact you?",
+          "answer": "You can reach us by email at contact@premiereligne.pro or by phone at 09 53 17 12 14."
+        },
+        {
+          "question": "Which countries do you serve?",
+          "answer": "We serve all of France, Europe, and Africa (Cameroon, Senegal, Ivory Coast, Mali, Gabon)."
+        },
+        {
+          "question": "How do I get a quote?",
+          "answer": "Fill out our online quote form or call us directly. We respond within 24 hours."
+        },
+        {
+          "question": "What should I do if I received a damaged order?",
+          "answer": "Contact us immediately by phone or email. We process all complaints within 48 hours."
+        },
+        {
+          "question": "How do I make changes to an order?",
+          "answer": "For any order modifications, contact us by email at contact@premiereligne.pro or by phone at 09.53.17.12.14."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "PREMIERE LIGNE is a local moving company with experts who meet clients' needs with care, safety and professionalism.",
+    "company": "PREMIERE LIGNE SASU",
+    "address": "31 avenue du nord, 95000 Cergy, France",
+    "warehouse": "244 Rue de l'ambassadeur, 95610 Eragny",
+    "phone1": "09.53.17.12.14",
+    "phone2": "06 95 14 99 74",
+    "email": "contact@premiereligne.pro",
+    "hours": "Monday - Friday, 8AM - 5PM",
+    "navigation": "Navigation",
+    "ourServices": "Our Services",
+    "essentials": "Essentials",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "faq": "FAQ",
+    "copyright": "All rights reserved.",
+    "emailLabel": "Contact"
+  },
+  "about": {
+    "hero": {
+      "title": "Who are we?",
+      "subtitle": "Discover PREMIERE LIGNE"
+    },
+    "story": {
+      "tag": "Our Story",
+      "title": "Years of experience and expertise",
+      "description": "Founded in the Val-d'Oise region, PREMIERE LIGNE was born from a passion for making moving and transport accessible, safe and stress-free. Our team has over 15 years of combined experience in the industry.",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "Founded",
+          "description": "Launch of PREMIERE LIGNE in Cergy"
+        },
+        {
+          "year": "2017",
+          "title": "Expansion",
+          "description": "Launch of international transport service to Africa"
+        },
+        {
+          "year": "2019",
+          "title": "Growth",
+          "description": "Warehouse expansion in Eragny, team of 10 people"
+        },
+        {
+          "year": "2022",
+          "title": "Diversification",
+          "description": "Launch of storage services and moving kits"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "15",
+        "suffix": "+",
+        "label": "Years of experience"
+      },
+      {
+        "value": "2000",
+        "suffix": "+",
+        "label": "Satisfied clients"
+      },
+      {
+        "value": "10",
+        "suffix": "",
+        "label": "Team members"
+      },
+      {
+        "value": "5",
+        "suffix": "",
+        "label": "Countries served"
+      }
+    ]
+  },
+  "services": {
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "Transport, logistics and moving"
+    },
+    "tabs": {
+      "moving": "Moving",
+      "transport": "Transport",
+      "storage": "Storage"
+    },
+    "moving": {
+      "title": "Professional & Residential Moving",
+      "description": "We handle your move from start to finish. Packing, loading, transport and unpacking - we take care of everything.",
+      "steps": [
+        {
+          "title": "Site visit",
+          "description": "Assessment of your volume and specific needs"
+        },
+        {
+          "title": "Packing",
+          "description": "Professional protection and packing of all your belongings"
+        },
+        {
+          "title": "Transport",
+          "description": "Secure delivery in a padded truck"
+        },
+        {
+          "title": "Unpacking",
+          "description": "Setup according to your instructions and removal of boxes"
+        }
+      ]
+    },
+    "transport": {
+      "title": "Goods Transport",
+      "description": "Parcel, furniture and goods transport service in France, Europe and to Africa.",
+      "types": [
+        {
+          "title": "Parcels",
+          "description": "Shipping parcels of all sizes"
+        },
+        {
+          "title": "Furniture",
+          "description": "Furniture transport with protection"
+        },
+        {
+          "title": "Pallets",
+          "description": "Shipping full pallets"
+        },
+        {
+          "title": "International",
+          "description": "Transport to Africa and Europe"
+        }
+      ]
+    },
+    "storage": {
+      "title": "Storage Space",
+      "description": "Custom storage solutions for short and long-term needs. Secure access and 24/7 surveillance.",
+      "features": [
+        "Secure individual units",
+        "24/7 access by appointment",
+        "Short and long-term solutions",
+        "Comprehensive insurance included"
+      ]
+    }
+  },
+  "moving": {
+    "hero": {
+      "title": "Moving",
+      "subtitle": "Complete service from A to Z"
+    },
+    "process": {
+      "title": "How does it work?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Site Visit",
+          "description": "An expert assesses your volume, needs and constraints. Free, personalized quote."
+        },
+        {
+          "number": "02",
+          "title": "Packing & Protection",
+          "description": "We pack your fragile and non-fragile belongings using professional materials."
+        },
+        {
+          "number": "03",
+          "title": "Secure Transport",
+          "description": "Loading and transport in a padded truck. Real-time tracking."
+        },
+        {
+          "number": "04",
+          "title": "Delivery & Setup",
+          "description": "Unloading, furniture reassembly and box removal. Everything is taken care of."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Our Packages",
+      "subtitle": "Choose the package that suits you",
+      "packages": [
+        {
+          "name": "Economy",
+          "description": "For smaller budgets that want to stay hands-on",
+          "features": [
+            "Delivery of supplies (boxes, tape, etc.)",
+            "Protection of sofas, bed frames and mattresses",
+            "Wardrobe boxes provided",
+            "Loading and unloading",
+            "Furniture disassembly/reassembly if needed"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Standard",
+          "description": "The best value for money",
+          "features": [
+            "Supply delivery based on site visit",
+            "Packing of fragile and non-fragile items",
+            "Wardrobe boxes for hanging clothes",
+            "Disassembly of fixed and freestanding furniture",
+            "Protective covers for bedding and cushions",
+            "Transport in a padded truck",
+            "Unloading and setup",
+            "Unpacking of fragile items",
+            "Removal of empty boxes"
+          ],
+          "highlighted": true
+        },
+        {
+          "name": "Silver",
+          "description": "For a turnkey moving experience",
+          "features": [
+            "Everything in the Standard package included",
+            "Complete packing of your home",
+            "Protection of electrical and electronic appliances",
+            "Cleaning of the departure property",
+            "Installation assistance in the new home",
+            "Enhanced comprehensive insurance"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Prestige",
+          "description": "Premium service without lifting a finger",
+          "features": [
+            "Everything in the Silver package included",
+            "Total management from A to Z",
+            "Premium packing with high-end materials",
+            "Coordination with service providers (EDF, internet, etc.)",
+            "Moving concierge service",
+            "Dedicated team leader oversight"
+          ],
+          "highlighted": false
+        }
+      ]
+    }
+  },
+  "transport": {
+    "hero": {
+      "title": "Transport",
+      "subtitle": "France, Europe and Africa"
+    },
+    "vehicles": {
+      "title": "Our Vehicles & Rates",
+      "subtitle": "Zone-based pricing - Ile-de-France",
+      "items": [
+        {
+          "name": "Break",
+          "description": "Ideal for small shipments and parcels",
+          "payload": "400 kg",
+          "volume": "2 m³",
+          "palettes": "1",
+          "dimensions": "120 × 100 × 100 cm",
+          "zoneA": "€40",
+          "zoneB": "€55",
+          "zoneC": "€85",
+          "national": "0.60 €/km round trip"
+        },
+        {
+          "name": "Van",
+          "description": "For medium shipments and furniture",
+          "payload": "1,500 kg",
+          "volume": "10 m³",
+          "palettes": "3",
+          "dimensions": "320 × 125 × 160 cm",
+          "zoneA": "€60",
+          "zoneB": "€80",
+          "zoneC": "€105",
+          "national": "0.65 €/km round trip"
+        },
+        {
+          "name": "Large Volume Tail Lift",
+          "description": "For large volumes and pallets",
+          "payload": "1,000 kg",
+          "volume": "20 m³",
+          "palettes": "8",
+          "dimensions": "400 × 200 × 200 cm",
+          "zoneA": "€85",
+          "zoneB": "€115",
+          "zoneC": "€125",
+          "national": "0.80 €/km round trip"
+        }
+      ]
+    },
+    "zones": {
+      "title": "Delivery Zones",
+      "subtitle": "Zone map around Paris",
+      "zoneA": {
+        "name": "Zone A",
+        "desc": "Paris intra-muros (75)"
+      },
+      "zoneB": {
+        "name": "Zone B",
+        "desc": "Inner suburbs (92, 93, 94, 95)"
+      },
+      "zoneC": {
+        "name": "Zone C",
+        "desc": "Outer suburbs (77, 78, 91)"
+      },
+      "national": "National (outside IDF)"
+    },
+    "conditions": {
+      "title": "Conditions",
+      "items": [
+        "20% VAT not included",
+        "Fairs and markets surcharge: +30%",
+        "Waiting fee: €25/h",
+        "Sundays and public holidays: +50%"
+      ]
+    },
+    "destinations": {
+      "title": "Our Destinations",
+      "items": [
+        {
+          "title": "France",
+          "description": "Complete national network, delivery throughout mainland France"
+        },
+        {
+          "title": "Europe",
+          "description": "Spain, Portugal, Germany, Belgium, Italy, United Kingdom"
+        },
+        {
+          "title": "Africa",
+          "description": "Cameroon, Senegal, Ivory Coast, Mali, Gabon - Door-to-door service"
+        }
+      ]
+    },
+    "process": {
+      "title": "How does it work?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Drop-off",
+          "description": "Bring your parcels to our warehouse in Eragny or request a pickup"
+        },
+        {
+          "number": "02",
+          "title": "Transport",
+          "description": "We pack, protect and ship your goods"
+        },
+        {
+          "number": "03",
+          "title": "Delivery",
+          "description": "Receive your parcels in good condition at destination"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "hero": {
+      "title": "Our Pricing",
+      "subtitle": "Transparent rate card"
+    },
+    "packages": {
+      "title": "Our Moving Packages",
+      "subtitle": "Choose the package that fits your needs"
+    },
+    "compare": {
+      "title": "Detailed Comparison",
+      "features": [
+        {
+          "name": "Supply delivery",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Fragile item packing",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Wardrobe boxes",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Furniture disassembly/reassembly",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Bedding protective covers",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Padded truck",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Complete unpacking",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Box removal",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Electronics protection",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Property cleaning",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Enhanced insurance",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Concierge service",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        },
+        {
+          "name": "Dedicated team leader",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        }
+      ]
+    },
+    "faq": {
+      "title": "Pricing questions",
+      "items": [
+        {
+          "question": "How is the price calculated?",
+          "answer": "The price depends on the volume to be moved, the distance, accessibility and the chosen package. Quotes are free."
+        },
+        {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept payment by check, bank transfer and cash. A 30% deposit is required at booking."
+        },
+        {
+          "question": "Are there any additional fees?",
+          "answer": "The quote includes everything. No hidden fees. Only additional services not included in the original quote will be charged extra."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact",
+      "subtitle": "Let's discuss your project"
+    },
+    "form": {
+      "title": "Request a Quote",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "serviceType": "Service type",
+      "serviceTypes": [
+        "Moving",
+        "Transport",
+        "Storage",
+        "Other"
+      ],
+      "date": "Preferred date",
+      "from": "Departure address",
+      "to": "Arrival address",
+      "volume": "Estimated volume",
+      "volumes": [
+        "Less than 20m3",
+        "20-50m3",
+        "50-100m3",
+        "More than 100m3"
+      ],
+      "message": "Message",
+      "messagePlaceholder": "Describe your project...",
+      "submit": "Send request",
+      "success": "Request sent successfully! We will respond within 24 hours.",
+      "error": "Error sending request. Please try again."
+    },
+    "info": {
+      "address": "Mailing Address",
+      "warehouse": "Warehouse",
+      "phones": "Phones",
+      "emailLabel": "Email",
+      "hoursLabel": "Business Hours",
+      "hours": "Monday - Friday, 8AM - 5PM"
+    }
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "seeAll": "See all",
+    "getQuote": "Request a quote",
+    "backToHome": "Back to home",
+    "recommended": "Recommended"
+  }
+}

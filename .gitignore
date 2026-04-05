@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*.local
+screenshots/
+reviews/
+.fe-pipeline.json
+*.tsbuildinfo
+*.zip
+task_plan.md
+findings.md
+progress.md
+.vercel

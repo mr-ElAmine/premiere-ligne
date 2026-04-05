@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@brave/brave-search-mcp-server"],
+      "env": {
+        "BRAVE_API_KEY": "BSAWU6d5isJuR1_zYZQEjwge0F2IQNM"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest", "--caps", "vision"]
+    },
+    "supabase": {
+      "type": "url",
+      "url": "https://mcp.supabase.com/mcp"
+    }
+  }
+}

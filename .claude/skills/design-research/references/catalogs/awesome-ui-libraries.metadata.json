@@ -1,0 +1,26 @@
+{
+  "source": "vendors/awesome-ui-libraries/README.md",
+  "counts": {
+    "all_entries": 181,
+    "code_sources": 143,
+    "visual_sources": 56
+  },
+  "generated": [
+    "awesome-ui-libraries.metadata.json",
+    "awesome-ui-libraries.all.json",
+    "awesome-ui-libraries.code-sources.json",
+    "awesome-ui-libraries.visual-sources.json",
+    "awesome-ui-libraries.summary.md",
+    "sections/collections.json",
+    "sections/components.json",
+    "sections/contents.json",
+    "sections/inspiration_websites.json",
+    "sections/other_my_awesome_lists.json",
+    "sections/styling.json",
+    "sections/templates.json",
+    "sections/ui_designs.json",
+    "sections/ui_libraries.json",
+    "sections/ui_shadcn.json",
+    "sections/ui_tailwind_css.json"
+  ]
+}

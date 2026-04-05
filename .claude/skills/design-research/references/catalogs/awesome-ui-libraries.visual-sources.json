@@ -1,0 +1,542 @@
+[
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Awwwards",
+    "repository": null,
+    "website": "https://www.awwwards.com/websites",
+    "website_url": "https://www.awwwards.com/websites",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Best Design on X",
+    "repository": null,
+    "website": "https://bestdesignsonx.com",
+    "website_url": "https://bestdesignsonx.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Best Website",
+    "repository": null,
+    "website": "https://bestwebsite.gallery",
+    "website_url": "https://bestwebsite.gallery",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Codrops",
+    "repository": null,
+    "website": "https://tympanus.net/codrops/webzibition",
+    "website_url": "https://tympanus.net/codrops/webzibition",
+    "favorite": "Top 1"
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "CSS Design Awards",
+    "repository": null,
+    "website": "https://www.cssdesignawards.com",
+    "website_url": "https://www.cssdesignawards.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Dark Mode Design",
+    "repository": null,
+    "website": "https://www.darkmodedesign.com",
+    "website_url": "https://www.darkmodedesign.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Godly",
+    "repository": null,
+    "website": "https://godly.website",
+    "website_url": "https://godly.website",
+    "favorite": "Top 1"
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "GSAP Showcase",
+    "repository": null,
+    "website": "https://gsap.com/showcase",
+    "website_url": "https://gsap.com/showcase",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Httpster",
+    "repository": null,
+    "website": "https://httpster.net",
+    "website_url": "https://httpster.net",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Landbook",
+    "repository": null,
+    "website": "https://land-book.com",
+    "website_url": "https://land-book.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Lapa Ninja",
+    "repository": null,
+    "website": "https://www.lapa.ninja",
+    "website_url": "https://www.lapa.ninja",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "MaxiBestOf",
+    "repository": null,
+    "website": "https://maxibestof.one",
+    "website_url": "https://maxibestof.one",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Minimal",
+    "repository": null,
+    "website": "https://minimal.gallery",
+    "website_url": "https://minimal.gallery",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Mobbin",
+    "repository": null,
+    "website": "https://mobbin.com",
+    "website_url": "https://mobbin.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "One Page Love",
+    "repository": null,
+    "website": "https://onepagelove.com",
+    "website_url": "https://onepagelove.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Page Flows",
+    "repository": null,
+    "website": "https://pageflows.com",
+    "website_url": "https://pageflows.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Site of Sites",
+    "repository": null,
+    "website": "https://www.siteofsites.co",
+    "website_url": "https://www.siteofsites.co",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "SiteInspire",
+    "repository": null,
+    "website": "https://www.siteinspire.com",
+    "website_url": "https://www.siteinspire.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "The FWA",
+    "repository": null,
+    "website": "https://thefwa.com",
+    "website_url": "https://thefwa.com",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "Visual Journal",
+    "repository": null,
+    "website": "https://visualjournal.it",
+    "website_url": "https://visualjournal.it",
+    "favorite": null
+  },
+  {
+    "_section": "Inspiration websites",
+    "_subsection": null,
+    "name": "visuelle.",
+    "repository": null,
+    "website": "https://visuelle.co.uk",
+    "website_url": "https://visuelle.co.uk",
+    "favorite": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Admin Dashboard",
+    "framework": "React",
+    "repository": "https://github.com/bundui/shadcn-admin-dashboard-free",
+    "repository_url": "https://github.com/bundui/shadcn-admin-dashboard-free",
+    "website": "https://shadcnuikit.com",
+    "website_url": "https://shadcnuikit.com",
+    "pro": "Yes",
+    "pro_url": "https://shadcnuikit.com/pricing",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Aniq-ui Marketplace",
+    "framework": null,
+    "repository": null,
+    "website": "https://www.aniq-ui.com",
+    "website_url": "https://www.aniq-ui.com",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Dashboard & Landing",
+    "framework": "React",
+    "repository": "https://github.com/shadcnstore/shadcn-dashboard-landing-template",
+    "repository_url": "https://github.com/shadcnstore/shadcn-dashboard-landing-template",
+    "website": null,
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Horizon",
+    "framework": "React",
+    "repository": "https://github.com/horizon-ui/horizon-ui-chakra",
+    "repository_url": "https://github.com/horizon-ui/horizon-ui-chakra",
+    "website": "https://horizon-ui.com",
+    "website_url": "https://horizon-ui.com",
+    "pro": "Yes",
+    "pro_url": "https://horizon-ui.com/pro",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "K8S UI",
+    "framework": "React",
+    "repository": "https://github.com/PRO-Robotech/openapi-ui",
+    "repository_url": "https://github.com/PRO-Robotech/openapi-ui",
+    "website": null,
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Next Shadcn Dashboard",
+    "framework": "React",
+    "repository": "https://github.com/Kiranism/next-shadcn-dashboard-starter",
+    "repository_url": "https://github.com/Kiranism/next-shadcn-dashboard-starter",
+    "website": null,
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Shadboard",
+    "framework": "React",
+    "repository": "https://github.com/Qualiora/shadboard",
+    "repository_url": "https://github.com/Qualiora/shadboard",
+    "website": "https://shadboard.vercel.app/",
+    "website_url": "https://shadboard.vercel.app/",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Shadcn Admin",
+    "framework": "React",
+    "repository": "https://github.com/satnaing/shadcn-admin",
+    "repository_url": "https://github.com/satnaing/shadcn-admin",
+    "website": "https://shadcn-admin.netlify.app",
+    "website_url": "https://shadcn-admin.netlify.app",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "shadcn-admin-kit",
+    "framework": "React",
+    "repository": "https://github.com/marmelab/shadcn-admin-kit",
+    "repository_url": "https://github.com/marmelab/shadcn-admin-kit",
+    "website": "https://marmelab.com/shadcn-admin-kit",
+    "website_url": "https://marmelab.com/shadcn-admin-kit",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Square UI Pro",
+    "framework": "React",
+    "repository": null,
+    "website": "https://pro.lndev.me",
+    "website_url": "https://pro.lndev.me",
+    "pro": "Yes",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Tabler",
+    "framework": "HTML5",
+    "repository": "https://github.com/tabler/tabler",
+    "repository_url": "https://github.com/tabler/tabler",
+    "website": "https://tabler.io/admin-template",
+    "website_url": "https://tabler.io/admin-template",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "TailAdmin",
+    "framework": "Multiple",
+    "repository": "https://github.com/TailAdmin",
+    "repository_url": "https://github.com/TailAdmin",
+    "website": "https://tailadmin.com",
+    "website_url": "https://tailadmin.com",
+    "pro": "Yes",
+    "pro_url": "https://tailadmin.com/pricing",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Dashboards",
+    "name": "Tailwindadmin",
+    "framework": "Multiple",
+    "repository": "https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template",
+    "repository_url": "https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template",
+    "website": "https://tailwind-admin.com/",
+    "website_url": "https://tailwind-admin.com/",
+    "pro": "Yes",
+    "pro_url": "https://tailwind-admin.com/pricing",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Other",
+    "name": "Fonttrio",
+    "framework": null,
+    "repository": "https://github.com/kapishdima/fonttrio",
+    "repository_url": "https://github.com/kapishdima/fonttrio",
+    "website": "https://www.fonttrio.xyz",
+    "website_url": "https://www.fonttrio.xyz",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Other",
+    "name": "Homeguardian",
+    "framework": "React",
+    "repository": "https://github.com/akash3444/homeguardian-shadcn-landing-page",
+    "repository_url": "https://github.com/akash3444/homeguardian-shadcn-landing-page",
+    "website": "https://homeguardian-shadcn-landing-page.vercel.app",
+    "website_url": "https://homeguardian-shadcn-landing-page.vercel.app",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Other",
+    "name": "Origin Layouts",
+    "framework": "React",
+    "repository": "https://github.com/origin-space/ui-experiments",
+    "repository_url": "https://github.com/origin-space/ui-experiments",
+    "website": "https://originui.com/layouts",
+    "website_url": "https://originui.com/layouts",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Other",
+    "name": "Page UI",
+    "framework": "React",
+    "repository": "https://github.com/danmindru/page-ui",
+    "repository_url": "https://github.com/danmindru/page-ui",
+    "website": null,
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "Templates",
+    "_subsection": "Other",
+    "name": "Shadify",
+    "framework": "React",
+    "repository": "https://github.com/tylerslaton/shadify",
+    "repository_url": "https://github.com/tylerslaton/shadify",
+    "website": null,
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": null,
+    "name": "Shadcn Design",
+    "repository": null,
+    "website": "https://www.shadcndesign.com",
+    "website_url": "https://www.shadcndesign.com",
+    "pro": "Yes",
+    "pro_url": "https://www.shadcndesign.com/pricing",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": null,
+    "name": "shadcraft",
+    "repository": null,
+    "website": "https://shadcraft.com",
+    "website_url": "https://shadcraft.com",
+    "pro": "Yes",
+    "pro_url": "https://shadcraft.com/pricing",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": "AI UI & Website Prompts",
+    "name": "DesignRocket",
+    "repository": null,
+    "website": "https://designrocket.io",
+    "website_url": "https://designrocket.io",
+    "pro": "YES",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": "AI UI & Website Prompts",
+    "name": "Motion Sites",
+    "repository": null,
+    "website": "https://motionsites.ai",
+    "website_url": "https://motionsites.ai",
+    "pro": null,
+    "favorite": null
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "21st Authors",
+    "website_url": "https://21st.dev/authors"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "21st",
+    "website_url": "https://21st.dev"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "Awesome Design Resources List",
+    "website_url": "https://github.com/darelova/Awesome-Design-Resources-List"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "Awesome React Design Systems",
+    "website_url": "https://github.com/jbranchaud/awesome-react-design-systems"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "Awesome UI component library",
+    "website_url": "https://github.com/anubhavsrivastava/awesome-ui-component-library"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "awesome-css-frameworks",
+    "website_url": "https://github.com/troxler/awesome-css-frameworks"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "awesome-design-systems",
+    "website_url": "https://github.com/alexpate/awesome-design-systems"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "awesome-minimalist",
+    "website_url": "https://github.com/neiesc/awesome-minimalist"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "awesome-react-components",
+    "website_url": "https://github.com/brillout/awesome-react-components"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "awesome-shadcn/ui",
+    "website_url": "https://github.com/birobirobiro/awesome-shadcn-ui"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "Design Resources for Developers",
+    "website_url": "https://github.com/bradtraversy/design-resources-for-developers"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "TOOOLS.design",
+    "website_url": "https://www.toools.design"
+  },
+  {
+    "_section": "Collections",
+    "_subsection": "UI components",
+    "name": "UIVerse",
+    "website_url": "https://uiverse.io"
+  }
+]

@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "title": "PREMIERE LIGNE - Transportes y Mudanzas",
+    "description": "Empresa de transportes, logistica y mudanzas para profesionales y particulares. Servicio en Francia e internacional."
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "moving": "Mudanzas",
+    "transport": "Transporte",
+    "pricing": "Tarifas",
+    "contact": "Contacto",
+    "getQuote": "Solicitar presupuesto",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "title": "TRANSPORTES &",
+      "titleAccent": "MUDANZAS",
+      "subtitle": "TRANQUILOS CON PREMIERE LIGNE",
+      "description": "PREMIERE LIGNE es una empresa de transportes, logistica y mudanzas para profesionales y particulares. Atiende las necesidades de sus clientes con atencion, seguridad y profesionalismo.",
+      "cta1": "Solicitar presupuesto",
+      "cta2": "Nuestros servicios"
+    },
+    "services": {
+      "tag": "Nuestros Servicios",
+      "title": "NUESTRA OFERTA",
+      "description": "Con nuestra experiencia en transporte, logistica y mudanzas, nos esforzamos por mantener precios accesibles y estables.",
+      "items": [
+        {
+          "title": "Mudanzas Locales",
+          "description": "Le acompanamos en su proyecto de mudanza por toda Francia y Europa."
+        },
+        {
+          "title": "Transporte Internacional",
+          "description": "Envio de paquetes y mercancias a Africa (Camerun, etc.) y Europa. Servicio puerta a puerta."
+        },
+        {
+          "title": "Kit de Mudanza",
+          "description": "Ofrecemos varios kits de mudanza completos. No se preocupe por los detalles."
+        },
+        {
+          "title": "Espacio de Almacenamiento",
+          "description": "Necesita un espacio de almacenamiento? Ofrecemos soluciones a medida para corto y largo plazo."
+        }
+      ]
+    },
+    "whyUs": {
+      "tag": "Por que Premiere Ligne",
+      "title": "POR QUE ELEGIRNOS?",
+      "description": "Nos distinguimos por nuestro compromiso inquebrantable con la satisfaccion del cliente y nuestro enfoque unico que pone sus necesidades en el centro de nuestro servicio.",
+      "features": [
+        {
+          "title": "Flexibilidad y adaptabilidad",
+          "description": "Nos adaptamos a sus necesidades unicas para ofrecerle una experiencia de transporte y mudanza sin complicaciones."
+        },
+        {
+          "title": "Equipo experimentado",
+          "description": "Nuestro equipo altamente calificado esta preparado para manejar cada etapa de sus operaciones con destreza."
+        }
+      ],
+      "stats": [
+        {
+          "value": "15",
+          "suffix": "+",
+          "label": "Anos de experiencia"
+        },
+        {
+          "value": "2000",
+          "suffix": "+",
+          "label": "Clientes satisfechos"
+        },
+        {
+          "value": "98",
+          "suffix": "%",
+          "label": "Tasa de satisfaccion"
+        },
+        {
+          "value": "5",
+          "suffix": "",
+          "label": "Paises atendidos"
+        }
+      ]
+    },
+    "portfolio": {
+      "tag": "Nuestros Trabajos",
+      "title": "Confian en nosotros",
+      "items": [
+        {
+          "title": "Mudanza Toulouse - Douala"
+        },
+        {
+          "title": "Transporte mercancias Paris - Cergy"
+        },
+        {
+          "title": "Mudanza de oficinas Lyon"
+        },
+        {
+          "title": "Almacenamiento largo plazo Eragny"
+        },
+        {
+          "title": "Envio de paquetes Francia - Camerun"
+        },
+        {
+          "title": "Mudanza particular Versailles"
+        }
+      ]
+    },
+    "testimonials": {
+      "tag": "Testimonios",
+      "title": "Lo que dicen nuestros clientes",
+      "items": [
+        {
+          "quote": "Teniamos paquetes urgentes para entregar en Douala, Camerun. Quedamos impresionados por el profesionalismo del equipo de Premiere Ligne. Los paquetes estaban perfectamente embalados y entregados a tiempo. Gracias PL!",
+          "name": "Roger NGWEN",
+          "role": "Director General de TARGET"
+        },
+        {
+          "quote": "Servicio completo, recogida en Toulouse y entrega en Douala, todas las operaciones incluidas. Muy satisfecho.",
+          "name": "Paul NGUESSONGE",
+          "role": "Director de operaciones, AFRICMONENY"
+        },
+        {
+          "quote": "Equipo puntual, cuidadoso y muy profesional. Mi mudanza se desarrollo sin ningun problema. Lo recomiendo ampliamente.",
+          "name": "Marie DUBOIS",
+          "role": "Particular, Cergy"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Listo para mudarse?",
+      "subtitle": "Contactenos hoy para un presupuesto gratuito y personalizado.",
+      "button": "Solicitar presupuesto"
+    },
+    "faq": {
+      "tag": "FAQ",
+      "title": "Tiene preguntas?",
+      "description": "Gracias a nuestras preguntas frecuentes, seguramente encontrara una respuesta entre las consultas mas habituales de nuestros clientes.",
+      "items": [
+        {
+          "question": "Como pueden contactarnos?",
+          "answer": "Puede contactarnos por correo electronico a contact@premiereligne.pro o por telefono al 09 53 17 12 14."
+        },
+        {
+          "question": "Que paises atienden?",
+          "answer": "Atendemos toda Francia, Europa y Africa (Camerun, Senegal, Costa de Marfil, Mali, Gabon)."
+        },
+        {
+          "question": "Como obtener un presupuesto?",
+          "answer": "Rellene nuestro formulario de presupuesto en linea o llamenos directamente. Le respondemos en menos de 24 horas."
+        },
+        {
+          "question": "Que debo hacer si recibi un pedido danado?",
+          "answer": "Contactenos inmediatamente por telefono o correo electronico. Procesamos toda reclamacion en un plazo de 48 horas."
+        },
+        {
+          "question": "Como hacer modificaciones a un pedido?",
+          "answer": "Para cualquier modificacion de pedido, contactenos por correo electronico a contact@premiereligne.pro o por telefono al 09.53.17.12.14."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "PREMIERE LIGNE es una empresa local de mudanzas con expertos que atienden las necesidades de los clientes con atencion, seguridad y profesionalismo.",
+    "company": "PREMIERE LIGNE SASU",
+    "address": "31 avenue du nord, 95000 Cergy, France",
+    "warehouse": "244 Rue de l'ambassadeur, 95610 Eragny",
+    "phone1": "09.53.17.12.14",
+    "phone2": "06 95 14 99 74",
+    "email": "contact@premiereligne.pro",
+    "hours": "Lunes a Viernes, 8H - 17H",
+    "navigation": "Navegacion",
+    "ourServices": "Nuestros Servicios",
+    "essentials": "Esencial",
+    "privacy": "Politica de privacidad",
+    "terms": "Condiciones de uso",
+    "faq": "FAQ",
+    "copyright": "Todos los derechos reservados.",
+    "emailLabel": "Contacto"
+  },
+  "about": {
+    "hero": {
+      "title": "Quienes somos?",
+      "subtitle": "Descubra PREMIERE LIGNE"
+    },
+    "story": {
+      "tag": "Nuestra Historia",
+      "title": "Anos de experiencia y saber hacer",
+      "description": "Fundada en Val-d'Oise, PREMIERE LIGNE nacio de la pasion por hacer las mudanzas y el transporte accesibles, seguros y sin estres. Nuestro equipo acumula mas de 15 anos de experiencia en el sector.",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "Creacion",
+          "description": "Lanzamiento de PREMIERE LIGNE en Cergy"
+        },
+        {
+          "year": "2017",
+          "title": "Expansion",
+          "description": "Inicio del servicio de transporte internacional hacia Africa"
+        },
+        {
+          "year": "2019",
+          "title": "Crecimiento",
+          "description": "Ampliacion del almacen en Eragny, equipo de 10 personas"
+        },
+        {
+          "year": "2022",
+          "title": "Diversificacion",
+          "description": "Lanzamiento del servicio de almacenamiento y kits de mudanza"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "15",
+        "suffix": "+",
+        "label": "Anos de experiencia"
+      },
+      {
+        "value": "2000",
+        "suffix": "+",
+        "label": "Clientes satisfechos"
+      },
+      {
+        "value": "10",
+        "suffix": "",
+        "label": "Colaboradores"
+      },
+      {
+        "value": "5",
+        "suffix": "",
+        "label": "Paises atendidos"
+      }
+    ]
+  },
+  "services": {
+    "hero": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Transporte, logistica y mudanzas"
+    },
+    "tabs": {
+      "moving": "Mudanzas",
+      "transport": "Transporte",
+      "storage": "Almacenamiento"
+    },
+    "moving": {
+      "title": "Mudanzas Profesionales y Particulares",
+      "description": "Nos encargamos de su mudanza de principio a fin. Embalaje, carga, transporte y desembalaje - gestionamos todo.",
+      "steps": [
+        {
+          "title": "Visita tecnica",
+          "description": "Evaluacion de su volumen y necesidades especificas"
+        },
+        {
+          "title": "Embalaje",
+          "description": "Proteccion y embalaje profesional de todas sus pertenencias"
+        },
+        {
+          "title": "Transporte",
+          "description": "Entrega segura en camion acolchado"
+        },
+        {
+          "title": "Desembalaje",
+          "description": "Instalacion segun sus indicaciones y retiro de cajas"
+        }
+      ]
+    },
+    "transport": {
+      "title": "Transporte de Mercancias",
+      "description": "Servicio de transporte de paquetes, muebles y mercancias en Francia, Europa y hacia Africa.",
+      "types": [
+        {
+          "title": "Paquetes",
+          "description": "Envio de paquetes de todos los tamanos"
+        },
+        {
+          "title": "Muebles",
+          "description": "Transporte de mobiliario con proteccion"
+        },
+        {
+          "title": "Palets",
+          "description": "Envio de palets completos"
+        },
+        {
+          "title": "Internacional",
+          "description": "Transporte hacia Africa y Europa"
+        }
+      ]
+    },
+    "storage": {
+      "title": "Espacio de Almacenamiento",
+      "description": "Soluciones de almacenamiento a medida para corto y largo plazo. Acceso seguro y vigilancia 24/7.",
+      "features": [
+        "Unidades individuales seguras",
+        "Acceso 24h con cita previa",
+        "Soluciones de corto y largo plazo",
+        "Seguro todo riesgo incluido"
+      ]
+    }
+  },
+  "moving": {
+    "hero": {
+      "title": "Mudanzas",
+      "subtitle": "Servicio completo de principio a fin"
+    },
+    "process": {
+      "title": "Como funciona?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Visita Tecnica",
+          "description": "Un experto evalua su volumen, necesidades y restricciones. Presupuesto gratuito y personalizado."
+        },
+        {
+          "number": "02",
+          "title": "Embalaje y Proteccion",
+          "description": "Emalajamos sus pertenencias fragiles y no fragiles con material profesional."
+        },
+        {
+          "number": "03",
+          "title": "Transporte Seguro",
+          "description": "Carga y transporte en camion acolchado. Seguimiento en tiempo real."
+        },
+        {
+          "number": "04",
+          "title": "Entrega e Instalacion",
+          "description": "Descarga, reensamblaje del mobiliario y retiro de cajas. Todo incluido."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Nuestros Paquetes",
+      "subtitle": "Elija el paquete que mejor se adapte a usted",
+      "packages": [
+        {
+          "name": "Economico",
+          "description": "Para presupuestos ajustados que quieren participar activamente",
+          "features": [
+            "Entrega de suministros (cajas, cinta adhesiva, etc.)",
+            "Proteccion de sofas, somieres y colchones",
+            "Dispensicion de cajas-armario",
+            "Carga y descarga",
+            "Desmontaje/montaje de muebles si es necesario"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Estandar",
+          "description": "La mejor relacion calidad-precio",
+          "features": [
+            "Entrega de suministros segun la visita tecnica",
+            "Embalaje de objetos fragiles y no fragiles",
+            "Cajas-armario para ropa en perchas",
+            "Desmontaje de muebles fijos o no fijos",
+            "Proteccion con fundas para litera y cojines",
+            "Transporte en camion acolchado",
+            "Descarga e instalacion",
+            "Desembalaje de objetos fragiles",
+            "Retiro de cajas vacias"
+          ],
+          "highlighted": true
+        },
+        {
+          "name": "Silver",
+          "description": "Para una mudanza llave en mano",
+          "features": [
+            "Todo el paquete Estandar incluido",
+            "Embalaje completo de su domicilio",
+            "Proteccion de aparatos electricos y electronicos",
+            "Limpieza de la vivienda de origen",
+            "Ayuda con la instalacion en la nueva vivienda",
+            "Seguro todo riesgo mejorado"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Prestige",
+          "description": "El servicio premium sin mover un dedo",
+          "features": [
+            "Todo el paquete Silver incluido",
+            "Gestion total de principio a fin",
+            "Embalaje premium con materiales de alta gama",
+            "Coordinacion con proveedores (EDF, internet, etc.)",
+            "Servicio de conserjeria de mudanza",
+            "Seguimiento dedicado por un jefe de equipo asignado"
+          ],
+          "highlighted": false
+        }
+      ]
+    }
+  },
+  "transport": {
+    "hero": {
+      "title": "Transporte",
+      "subtitle": "Francia, Europa y Africa"
+    },
+    "vehicles": {
+      "title": "Nuestros Vehiculos y Tarifas",
+      "subtitle": "Precios por zona - Isla de Francia",
+      "items": [
+        {
+          "name": "Break",
+          "description": "Ideal para pequenos envios y paquetes",
+          "payload": "400 kg",
+          "volume": "2 m³",
+          "palettes": "1",
+          "dimensions": "120 × 100 × 100 cm",
+          "zoneA": "40 €",
+          "zoneB": "55 €",
+          "zoneC": "85 €",
+          "national": "0,60 €/km ida y vuelta"
+        },
+        {
+          "name": "Furgon",
+          "description": "Para envios medianos y muebles",
+          "payload": "1 500 kg",
+          "volume": "10 m³",
+          "palettes": "3",
+          "dimensions": "320 × 125 × 160 cm",
+          "zoneA": "60 €",
+          "zoneB": "80 €",
+          "zoneC": "105 €",
+          "national": "0,65 €/km ida y vuelta"
+        },
+        {
+          "name": "Gran Volumen Elevador",
+          "description": "Para grandes volumenes y palets",
+          "payload": "1 000 kg",
+          "volume": "20 m³",
+          "palettes": "8",
+          "dimensions": "400 × 200 × 200 cm",
+          "zoneA": "85 €",
+          "zoneB": "115 €",
+          "zoneC": "125 €",
+          "national": "0,80 €/km ida y vuelta"
+        }
+      ]
+    },
+    "zones": {
+      "title": "Zonas de Entrega",
+      "subtitle": "Mapa de zonas alrededor de Paris",
+      "zoneA": {
+        "name": "Zona A",
+        "desc": "Paris intra-muros (75)"
+      },
+      "zoneB": {
+        "name": "Zona B",
+        "desc": "Pequeña corona (92, 93, 94, 95)"
+      },
+      "zoneC": {
+        "name": "Zona C",
+        "desc": "Gran corona (77, 78, 91)"
+      },
+      "national": "Nacional (fuera de IDF)"
+    },
+    "conditions": {
+      "title": "Condiciones",
+      "items": [
+        "IVA 20% no incluido",
+        "Recargo ferias y mercados: +30%",
+        "Espera: 25 €/h",
+        "Domingos y festivos: +50%"
+      ]
+    },
+    "destinations": {
+      "title": "Nuestros Destinos",
+      "items": [
+        {
+          "title": "Francia",
+          "description": "Red nacional completa, entrega en toda la Francia metropolitana"
+        },
+        {
+          "title": "Europa",
+          "description": "Espana, Portugal, Alemania, Belgica, Italia, Reino Unido"
+        },
+        {
+          "title": "Africa",
+          "description": "Camerun, Senegal, Costa de Marfil, Mali, Gabon - Servicio puerta a puerta"
+        }
+      ]
+    },
+    "process": {
+      "title": "Como funciona?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Entrega",
+          "description": "Traiga sus paquetes a nuestro almacen en Eragny o solicite una recogida"
+        },
+        {
+          "number": "02",
+          "title": "Transporte",
+          "description": "Emalajamos, protegemos y enviamos sus mercancias"
+        },
+        {
+          "number": "03",
+          "title": "Entrega",
+          "description": "Reciba sus paquetes en buen estado en el destino"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "hero": {
+      "title": "Nuestras Tarifas",
+      "subtitle": "Tabla de precios transparente"
+    },
+    "packages": {
+      "title": "Nuestros Paquetes de Mudanza",
+      "subtitle": "Elija el paquete adaptado a sus necesidades"
+    },
+    "compare": {
+      "title": "Comparacion Detallada",
+      "features": [
+        {
+          "name": "Entrega de suministros",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Embalaje de objetos fragiles",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Cajas-armario",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Desmontaje/montaje de muebles",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Fundas protectoras para litera",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Camion acolchado",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Desembalaje completo",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Retiro de cajas",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Proteccion de electronica",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Limpieza de vivienda",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Seguro mejorado",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Servicio de conserjeria",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        },
+        {
+          "name": "Jefe de equipo dedicado",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas sobre tarifas",
+      "items": [
+        {
+          "question": "Como se calcula la tarifa?",
+          "answer": "La tarifa depende del volumen a transportar, la distancia, la accesibilidad y el paquete elegido. El presupuesto es gratuito."
+        },
+        {
+          "question": "Que metodos de pago aceptan?",
+          "answer": "Aceptamos pagos con cheque, transferencia bancaria y efectivo. Se requiere un deposito del 30% al hacer la reserva."
+        },
+        {
+          "question": "Hay cargos adicionales?",
+          "answer": "El presupuesto incluye todo. Sin cargos ocultos. Solo los servicios adicionales no previstos en el presupuesto se facturaran aparte."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contacto",
+      "subtitle": "Hablemos de su proyecto"
+    },
+    "form": {
+      "title": "Solicitar un Presupuesto",
+      "name": "Nombre completo",
+      "email": "Correo electronico",
+      "phone": "Telefono",
+      "serviceType": "Tipo de servicio",
+      "serviceTypes": [
+        "Mudanza",
+        "Transporte",
+        "Almacenamiento",
+        "Otro"
+      ],
+      "date": "Fecha deseada",
+      "from": "Direccion de origen",
+      "to": "Direccion de destino",
+      "volume": "Volumen estimado",
+      "volumes": [
+        "Menos de 20m3",
+        "20-50m3",
+        "50-100m3",
+        "Mas de 100m3"
+      ],
+      "message": "Mensaje",
+      "messagePlaceholder": "Describa su proyecto...",
+      "submit": "Enviar solicitud",
+      "success": "Solicitud enviada con exito! Le responderemos en menos de 24 horas.",
+      "error": "Error al enviar. Por favor, intente de nuevo."
+    },
+    "info": {
+      "address": "Direccion Postal",
+      "warehouse": "Almacen",
+      "phones": "Telefonos",
+      "emailLabel": "Correo electronico",
+      "hoursLabel": "Horario",
+      "hours": "Lunes a Viernes, 8H - 17H"
+    }
+  },
+  "common": {
+    "learnMore": "Mas informacion",
+    "seeAll": "Ver todo",
+    "getQuote": "Solicitar presupuesto",
+    "backToHome": "Volver al inicio",
+    "recommended": "Recomendado"
+  }
+}

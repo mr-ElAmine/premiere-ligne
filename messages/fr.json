@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "title": "PREMIERE LIGNE - Transports & Demenagements",
+    "description": "Entreprise de transports, logistique et demenagements professionnels et particuliers. Service en France et a l'international."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "A propos",
+    "services": "Services",
+    "moving": "Demenagement",
+    "transport": "Transport",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "getQuote": "Demander un devis",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "title": "TRANSPORTS &",
+      "titleAccent": "DEMENAGEMENTS",
+      "subtitle": "SEREIN AVEC PREMIERE LIGNE",
+      "description": "PREMIERE LIGNE est une entreprise de transports, de logistique et de demenagements pro & particuliers. Elle repond aux besoins des clients avec attention, securite et professionnalisme.",
+      "cta1": "Demander un devis",
+      "cta2": "Nos services"
+    },
+    "services": {
+      "tag": "Nos Services",
+      "title": "NOTRE OFFRE",
+      "description": "Avec notre expertise dans les domaines du transport, de la logistique et du demenagement, nous nous efforcons de garder les prix anti-inflation.",
+      "items": [
+        {
+          "title": "Demenagement Local",
+          "description": "Nous vous accompagnons dans votre projet de demenagement dans toute la France et en Europe."
+        },
+        {
+          "title": "Transport International",
+          "description": "Envoi de colis et marchandises vers l'Afrique (Cameroun, etc.) et l'Europe. Service porte-a-porte."
+        },
+        {
+          "title": "Kit Demenagement",
+          "description": "Nous offrons plusieurs kits de demenagement complets. Ne vous inquietez plus pour les details."
+        },
+        {
+          "title": "Espace de Stockage",
+          "description": "Besoin d'un espace de stockage ? Nous proposons une solution sur-mesure courte et longue duree."
+        }
+      ]
+    },
+    "whyUs": {
+      "tag": "Pourquoi Premiere Ligne",
+      "title": "POURQUOI NOUS CHOISIR ?",
+      "description": "Nous nous demarquons par notre engagement inebranlable envers la satisfaction client et notre approche unique qui place vos besoins au coeur de notre service.",
+      "features": [
+        {
+          "title": "Flexibilite et adaptabilite",
+          "description": "Nous nous adaptons a vos besoins uniques pour vous offrir une experience de transport et de demenagement sans tracas."
+        },
+        {
+          "title": "Equipe experimentee",
+          "description": "Notre equipe hautement qualifiee est formee pour traiter chaque etape de vos operations avec dexterite."
+        }
+      ],
+      "stats": [
+        {
+          "value": "15",
+          "suffix": "+",
+          "label": "Annees d'experience"
+        },
+        {
+          "value": "2000",
+          "suffix": "+",
+          "label": "Clients satisfaits"
+        },
+        {
+          "value": "98",
+          "suffix": "%",
+          "label": "Taux de satisfaction"
+        },
+        {
+          "value": "5",
+          "suffix": "",
+          "label": "Pays desservis"
+        }
+      ]
+    },
+    "portfolio": {
+      "tag": "Nos Realisations",
+      "title": "Ils nous font confiance",
+      "items": [
+        {
+          "title": "Demenagement Toulouse - Douala"
+        },
+        {
+          "title": "Transport marchandises Paris - Cergy"
+        },
+        {
+          "title": "Demenagement bureau Lyon"
+        },
+        {
+          "title": "Stockage longue duree Eragny"
+        },
+        {
+          "title": "Envoi colis France - Cameroun"
+        },
+        {
+          "title": "Demenagement particulier Versailles"
+        }
+      ]
+    },
+    "testimonials": {
+      "tag": "Temoignages",
+      "title": "Ce que disent nos clients",
+      "items": [
+        {
+          "quote": "Nous avions des colis urgents a livrer a Douala au Cameroun. Nous avons ete epates par le professionnalisme de l'equipe Premiere Ligne. Colis super bien emballe et livre dans les delais. Merci PL !",
+          "name": "Roger NGWEN",
+          "role": "Directeur General de TARGET"
+        },
+        {
+          "quote": "Service complet, enlevement a Toulouse et livraison a Douala, toutes operations comprises. Tres satisfait.",
+          "name": "Paul NGUESSONGE",
+          "role": "Directeur des operations AFRICMONENY"
+        },
+        {
+          "quote": "Equipe ponctuelle, soigneuse et tres professionnelle. Mon demenagement s'est passe sans aucun souci. Je recommande vivement.",
+          "name": "Marie DUBOIS",
+          "role": "Particulier, Cergy"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Pret a demenager ?",
+      "subtitle": "Contactez-nous des aujourd'hui pour un devis gratuit et personnalise.",
+      "button": "Demander un devis"
+    },
+    "faq": {
+      "tag": "FAQ",
+      "title": "Vous avez des questions ?",
+      "description": "Grace a notre FAQ, vous trouverez certainement une reponse parmi les questions les plus frequemment posees par nos clients.",
+      "items": [
+        {
+          "question": "Comment nous contacter ?",
+          "answer": "Vous pouvez nous contacter par mail a contact@premiereligne.pro ou par telephone au 09 53 17 12 14."
+        },
+        {
+          "question": "Quels pays desservez-vous ?",
+          "answer": "Nous desservons toute la France, l'Europe, et l'Afrique (Cameroun, Senegal, Cote d'Ivoire, Mali, Gabon)."
+        },
+        {
+          "question": "Comment obtenir un devis ?",
+          "answer": "Remplissez notre formulaire de devis en ligne ou appelez-nous directement. Nous vous repondons sous 24h."
+        },
+        {
+          "question": "Que dois-je faire si j'ai recu une commande abimee ?",
+          "answer": "Contactez-nous immediatement par telephone ou email. Nous traitons toute reclamation sous 48h."
+        },
+        {
+          "question": "Comment apporter des modifications a une commande ?",
+          "answer": "Pour toute modification de commande, contactez-nous par mail a contact@premiereligne.pro ou par telephone au 09.53.17.12.14."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "PREMIERE LIGNE est une entreprise de demenagement locale avec des experts, qui repondent aux besoins des clients avec attention, securite et professionnalisme.",
+    "company": "PREMIERE LIGNE SASU",
+    "address": "31 avenue du nord, 95000 Cergy, France",
+    "warehouse": "244 Rue de l'ambassadeur, 95610 Eragny",
+    "phone1": "09.53.17.12.14",
+    "phone2": "06 95 14 99 74",
+    "email": "contact@premiereligne.pro",
+    "hours": "Lundi - Vendredi, 8H - 17H",
+    "navigation": "Navigation",
+    "ourServices": "Nos Services",
+    "essentials": "Essentiels",
+    "privacy": "Politique de confidentialite",
+    "terms": "Conditions d'utilisation",
+    "faq": "FAQ",
+    "copyright": "Tous droits reserves.",
+    "emailLabel": "Contact"
+  },
+  "about": {
+    "hero": {
+      "title": "Qui sommes-nous ?",
+      "subtitle": "Decouvrez PREMIERE LIGNE"
+    },
+    "story": {
+      "tag": "Notre Histoire",
+      "title": "Plusieurs annees d'experience et de savoir-faire",
+      "description": "Fondee dans le Val-d'Oise, PREMIERE LIGNE est nee de la passion de rendre le demenagement et le transport accessibles, surs et sans stress. Notre equipe cumule plus de 15 ans d'experience dans le secteur.",
+      "timeline": [
+        {
+          "year": "2015",
+          "title": "Creation",
+          "description": "Lancement de PREMIERE LIGNE a Cergy"
+        },
+        {
+          "year": "2017",
+          "title": "Expansion",
+          "description": "Ouverture du service de transport international vers l'Afrique"
+        },
+        {
+          "year": "2019",
+          "title": "Croissance",
+          "description": "Aggrandissement de l'entrepot a Eragny, equipe de 10 personnes"
+        },
+        {
+          "year": "2022",
+          "title": "Diversification",
+          "description": "Lancement du service de stockage et kits demenagement"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "15",
+        "suffix": "+",
+        "label": "Annees d'experience"
+      },
+      {
+        "value": "2000",
+        "suffix": "+",
+        "label": "Clients satisfaits"
+      },
+      {
+        "value": "10",
+        "suffix": "",
+        "label": "Collaborateurs"
+      },
+      {
+        "value": "5",
+        "suffix": "",
+        "label": "Pays desservis"
+      }
+    ]
+  },
+  "services": {
+    "hero": {
+      "title": "Nos Services",
+      "subtitle": "Transport, logistique et demenagement"
+    },
+    "tabs": {
+      "moving": "Demenagement",
+      "transport": "Transport",
+      "storage": "Stockage"
+    },
+    "moving": {
+      "title": "Demenagement Professionnel & Particulier",
+      "description": "Nous prenons en charge votre demenagement de A a Z. Emballage, chargement, transport et deballage - nous gerons tout.",
+      "steps": [
+        {
+          "title": "Visite technique",
+          "description": "Evaluation de votre volume et de vos besoins specifiques"
+        },
+        {
+          "title": "Emballage",
+          "description": "Protection et emballage professionnel de tous vos effets"
+        },
+        {
+          "title": "Transport",
+          "description": "Acheminement securise en camion capitonne"
+        },
+        {
+          "title": "Deballage",
+          "description": "Mise en place selon vos indications et debarras des cartons"
+        }
+      ]
+    },
+    "transport": {
+      "title": "Transport de Marchandises",
+      "description": "Service de transport de colis, meubles et marchandises en France, en Europe et vers l'Afrique.",
+      "types": [
+        {
+          "title": "Colis",
+          "description": "Envoi de colis de toutes tailles"
+        },
+        {
+          "title": "Meubles",
+          "description": "Transport de mobilier avec protection"
+        },
+        {
+          "title": "Palettes",
+          "description": "Envoi de palettes completes"
+        },
+        {
+          "title": "International",
+          "description": "Transport vers l'Afrique et l'Europe"
+        }
+      ]
+    },
+    "storage": {
+      "title": "Espace de Stockage",
+      "description": "Solution de stockage sur-mesure pour courte et longue duree. Acces securise et surveillance 24/7.",
+      "features": [
+        "Box individuels securises",
+        "Acces 24h/24 sur rendez-vous",
+        "Solution courte et longue duree",
+        "Assurance tous risques incluse"
+      ]
+    }
+  },
+  "moving": {
+    "hero": {
+      "title": "Demenagement",
+      "subtitle": "Service complet de A a Z"
+    },
+    "process": {
+      "title": "Comment ca se passe ?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Visite Technique",
+          "description": "Un expert evalue votre volume, vos besoins et contraintes. Devis gratuit et personnalise."
+        },
+        {
+          "number": "02",
+          "title": "Emballage & Protection",
+          "description": "Nous emballons vos affaires fragiles et non fragiles avec du materiel professionnel."
+        },
+        {
+          "number": "03",
+          "title": "Transport Securise",
+          "description": "Chargement et transport en camion capitonne. Suivi en temps reel."
+        },
+        {
+          "number": "04",
+          "title": "Livraison & Mise en Place",
+          "description": "Dechargement, remontage du mobilier et debarras des cartons. Tout est pris en charge."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Nos Formules",
+      "subtitle": "Choisissez la formule qui vous convient",
+      "packages": [
+        {
+          "name": "Economique",
+          "description": "Pour les petits budgets qui veulent garder la main",
+          "features": [
+            "Livraison des fournitures (cartons, adhesif...)",
+            "Protection des canapes, sommiers et matelas",
+            "Mise a disposition de cartons penderie",
+            "Chargement et dechargement",
+            "Demontage/remontage du mobilier si necessaire"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Standard",
+          "description": "Le meilleur rapport qualite-prix",
+          "features": [
+            "Livraison fourniture selon visite technique",
+            "Emballage objets fragiles et non fragiles",
+            "Cartons penderie pour vetements sur cintre",
+            "Demontage du mobilier fixe ou non fixe",
+            "Protection sous housse literie et coussins",
+            "Transport en camion capitonne",
+            "Dechargement et mise en place",
+            "Deballage des objets fragiles",
+            "Debarras des cartons vides"
+          ],
+          "highlighted": true
+        },
+        {
+          "name": "Silver",
+          "description": "Pour un demenagement cle en main",
+          "features": [
+            "Tout le package Standard inclus",
+            "Emballage complet de votre domicile",
+            "Protection appareils electriques et electroniques",
+            "Nettoyage du logement de depart",
+            "Aide a l'installation dans le nouveau logement",
+            "Assurance tous risques renforcee"
+          ],
+          "highlighted": false
+        },
+        {
+          "name": "Prestige",
+          "description": "Le service premium sans lever le petit doigt",
+          "features": [
+            "Tout le package Silver inclus",
+            "Gestion totale de A a Z",
+            "Emballage premium avec materiaux haut de gamme",
+            "Coordination avec les prestataires (EDF, internet...)",
+            "Service de conciergerie demenagement",
+            "Suivi dedie par un chef d'equipe attitre"
+          ],
+          "highlighted": false
+        }
+      ]
+    }
+  },
+  "transport": {
+    "hero": {
+      "title": "Transport",
+      "subtitle": "France, Europe et Afrique"
+    },
+    "vehicles": {
+      "title": "Nos Vehicules & Tarifs",
+      "subtitle": "Tarifs par zone - Ile-de-France",
+      "items": [
+        {
+          "name": "Break",
+          "description": "Ideal pour petits envois et colis",
+          "payload": "400 kg",
+          "volume": "2 m³",
+          "palettes": "1",
+          "dimensions": "120 × 100 × 100 cm",
+          "zoneA": "40 €",
+          "zoneB": "55 €",
+          "zoneC": "85 €",
+          "national": "0,60 €/km A/R"
+        },
+        {
+          "name": "Fourgon",
+          "description": "Pour envois moyens et mobilier",
+          "payload": "1 500 kg",
+          "volume": "10 m³",
+          "palettes": "3",
+          "dimensions": "320 × 125 × 160 cm",
+          "zoneA": "60 €",
+          "zoneB": "80 €",
+          "zoneC": "105 €",
+          "national": "0,65 €/km A/R"
+        },
+        {
+          "name": "Grand Volume Hayon",
+          "description": "Pour grands volumes et palettes",
+          "payload": "1 000 kg",
+          "volume": "20 m³",
+          "palettes": "8",
+          "dimensions": "400 × 200 × 200 cm",
+          "zoneA": "85 €",
+          "zoneB": "115 €",
+          "zoneC": "125 €",
+          "national": "0,80 €/km A/R"
+        }
+      ]
+    },
+    "zones": {
+      "title": "Zones de Livraison",
+      "subtitle": "Carte des zones autour de Paris",
+      "zoneA": {
+        "name": "Zone A",
+        "desc": "Paris intra-muros (75)"
+      },
+      "zoneB": {
+        "name": "Zone B",
+        "desc": "Petite couronne (92, 93, 94, 95)"
+      },
+      "zoneC": {
+        "name": "Zone C",
+        "desc": "Grande couronne (77, 78, 91)"
+      },
+      "national": "National (hors IDF)"
+    },
+    "conditions": {
+      "title": "Conditions",
+      "items": [
+        "TVA 20% non incluse",
+        "Majoration foires et marches : +30%",
+        "Attente : 25 €/h",
+        "Dimanche et jours feries : +50%"
+      ]
+    },
+    "destinations": {
+      "title": "Nos Destinations",
+      "items": [
+        {
+          "title": "France",
+          "description": "Reseau national complet, livraison dans toute la France metropolitaine"
+        },
+        {
+          "title": "Europe",
+          "description": "Espagne, Portugal, Allemagne, Belgique, Italie, Royaume-Uni"
+        },
+        {
+          "title": "Afrique",
+          "description": "Cameroun, Senegal, Cote d'Ivoire, Mali, Gabon - Service porte-a-porte"
+        }
+      ]
+    },
+    "process": {
+      "title": "Comment ca marche ?",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Depot",
+          "description": "Apportez vos colis a notre entrepot a Eragny ou demandez un enlevement"
+        },
+        {
+          "number": "02",
+          "title": "Transport",
+          "description": "Nous emballons, protegeons et acheminons vos marchandises"
+        },
+        {
+          "number": "03",
+          "title": "Livraison",
+          "description": "Reception de vos colis en bon etat a destination"
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "hero": {
+      "title": "Nos Tarifs",
+      "subtitle": "Grille tarifaire transparente"
+    },
+    "packages": {
+      "title": "Nos Formules Demenagement",
+      "subtitle": "Choisissez la formule adaptee a vos besoins"
+    },
+    "compare": {
+      "title": "Comparatif Detaille",
+      "features": [
+        {
+          "name": "Livraison fournitures",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Emballage objets fragiles",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Cartons penderie",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Demontage/remontage mobilier",
+          "eco": true,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Protection housse literie",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Camion capitonne",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Deballage complet",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Debarras cartons",
+          "eco": false,
+          "standard": true,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Protection electronique",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Nettoyage logement",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Assurance renforcee",
+          "eco": false,
+          "standard": false,
+          "silver": true,
+          "prestige": true
+        },
+        {
+          "name": "Service conciergerie",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        },
+        {
+          "name": "Chef d'equipe dedie",
+          "eco": false,
+          "standard": false,
+          "silver": false,
+          "prestige": true
+        }
+      ]
+    },
+    "faq": {
+      "title": "Questions sur les tarifs",
+      "items": [
+        {
+          "question": "Comment est calcule le tarif ?",
+          "answer": "Le tarif depend du volume a demenager, de la distance, de l'accessibilite et de la formule choisie. Le devis est gratuit."
+        },
+        {
+          "question": "Quels modes de paiement acceptez-vous ?",
+          "answer": "Nous acceptons les paiements par cheque, virement bancaire et especes. Un acompte de 30% est demande a la reservation."
+        },
+        {
+          "question": "Y a-t-il des frais supplementaires ?",
+          "answer": "Le devis inclus tout. Pas de frais caches. Seuls les services supplementaires non prevus au devis seront factures en plus."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact",
+      "subtitle": "Parlons de votre projet"
+    },
+    "form": {
+      "title": "Demander un Devis",
+      "name": "Nom complet",
+      "email": "Email",
+      "phone": "Telephone",
+      "serviceType": "Type de service",
+      "serviceTypes": [
+        "Demenagement",
+        "Transport",
+        "Stockage",
+        "Autre"
+      ],
+      "date": "Date souhaitee",
+      "from": "Adresse de depart",
+      "to": "Adresse d'arrivee",
+      "volume": "Volume estimatif",
+      "volumes": [
+        "Moins de 20m3",
+        "20-50m3",
+        "50-100m3",
+        "Plus de 100m3"
+      ],
+      "message": "Message",
+      "messagePlaceholder": "Decrivez votre projet...",
+      "submit": "Envoyer la demande",
+      "success": "Demande envoyee avec succes ! Nous vous repondons sous 24h.",
+      "error": "Erreur lors de l'envoi. Veuillez reessayer."
+    },
+    "info": {
+      "address": "Adresse Postale",
+      "warehouse": "Entrepot",
+      "phones": "Telephones",
+      "emailLabel": "Email",
+      "hoursLabel": "Horaires",
+      "hours": "Lundi - Vendredi, 8H - 17H"
+    }
+  },
+  "common": {
+    "learnMore": "En savoir plus",
+    "seeAll": "Voir tout",
+    "getQuote": "Demander un devis",
+    "backToHome": "Retour a l'accueil",
+    "recommended": "Recommande"
+  }
+}

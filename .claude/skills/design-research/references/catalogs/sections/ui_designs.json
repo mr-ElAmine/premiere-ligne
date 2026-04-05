@@ -1,0 +1,44 @@
+[
+  {
+    "_section": "UI Designs",
+    "_subsection": null,
+    "name": "Shadcn Design",
+    "repository": null,
+    "website": "https://www.shadcndesign.com",
+    "website_url": "https://www.shadcndesign.com",
+    "pro": "Yes",
+    "pro_url": "https://www.shadcndesign.com/pricing",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": null,
+    "name": "shadcraft",
+    "repository": null,
+    "website": "https://shadcraft.com",
+    "website_url": "https://shadcraft.com",
+    "pro": "Yes",
+    "pro_url": "https://shadcraft.com/pricing",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": "AI UI & Website Prompts",
+    "name": "DesignRocket",
+    "repository": null,
+    "website": "https://designrocket.io",
+    "website_url": "https://designrocket.io",
+    "pro": "YES",
+    "favorite": null
+  },
+  {
+    "_section": "UI Designs",
+    "_subsection": "AI UI & Website Prompts",
+    "name": "Motion Sites",
+    "repository": null,
+    "website": "https://motionsites.ai",
+    "website_url": "https://motionsites.ai",
+    "pro": null,
+    "favorite": null
+  }
+]

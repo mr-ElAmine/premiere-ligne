@@ -1,0 +1,56 @@
+[
+  {
+    "_section": "UI Tailwind CSS",
+    "_subsection": null,
+    "name": "Float UI",
+    "framework": "Multiple",
+    "repository": "https://github.com/MarsX-dev/floatui",
+    "repository_url": "https://github.com/MarsX-dev/floatui",
+    "website": "https://floatui.com",
+    "website_url": "https://floatui.com",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "UI Tailwind CSS",
+    "_subsection": null,
+    "name": "Flowbite",
+    "framework": "Multiple",
+    "repository": "https://github.com/themesberg/flowbite",
+    "repository_url": "https://github.com/themesberg/flowbite",
+    "website": "https://flowbite.com",
+    "website_url": "https://flowbite.com",
+    "pro": null,
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "UI Tailwind CSS",
+    "_subsection": null,
+    "name": "Tailgrids",
+    "framework": "Multiple",
+    "repository": "https://github.com/TailGrids/tailwind-ui-components",
+    "repository_url": "https://github.com/TailGrids/tailwind-ui-components",
+    "website": "https://tailgrids.com",
+    "website_url": "https://tailgrids.com",
+    "pro": "Yes",
+    "pro_url": "https://tailgrids.com/pricing",
+    "favorite": null,
+    "mcp": null
+  },
+  {
+    "_section": "UI Tailwind CSS",
+    "_subsection": null,
+    "name": "TW Elements",
+    "framework": "Multiple",
+    "repository": "https://github.com/mdbootstrap/TW-Elements",
+    "repository_url": "https://github.com/mdbootstrap/TW-Elements",
+    "website": "https://tw-elements.com",
+    "website_url": "https://tw-elements.com",
+    "pro": "Yes",
+    "pro_url": "https://tw-elements.com/pro",
+    "favorite": null,
+    "mcp": null
+  }
+]
